@@ -1,0 +1,31 @@
+
+#include <zephyr/dt-bindings/gpio/gpio.h>
+
+&{/leds} {
+    car_green: car_green_led {
+        gpios = <&gpio0 3 GPIO_ACTIVE_HIGH>;
+        label = "Verde veiculos";
+    };
+
+    car_yellow: car_yellow_led{
+	gpios = <&gpio0 4 GPIO_ACTIVE_HIGH>;
+	label = "Amarelo Veículos";
+    };
+
+    car_red: car_red_led{
+	gpios = <&gpio0 28 GPIO_ACTIVE_HIGH>;
+	label="Vermelho Veiculos";
+
+    };
+};
+
+
+/ {
+    aliases {
+
+    car-green = &car_green;
+	car-yellow = &car_yellow;
+	car-red = &car_red;
+
+    };
+};
