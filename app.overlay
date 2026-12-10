@@ -8,24 +8,23 @@
     };
 
     car_yellow: car_yellow_led{
-	gpios = <&gpio0 4 GPIO_ACTIVE_HIGH>;
-	label = "Amarelo Veículos";
+        gpios = <&gpio0 4 GPIO_ACTIVE_HIGH>;
+        label = "Amarelo Veículos";
     };
 
     car_red: car_red_led{
-	gpios = <&gpio0 28 GPIO_ACTIVE_HIGH>;
-	label="Vermelho Veiculos";
-
+        gpios = <&gpio0 28 GPIO_ACTIVE_HIGH>;
+        label = "Vermelho Veiculos";
     };
 };
 
 
 / {
     aliases {
-
-    car-green = &car_green;
-	car-yellow = &car_yellow;
-	car-red = &car_red;
-
+        car-green = &car_green;
+        car-yellow = &car_yellow;
+        car-red = &car_red;
+        ped-green  = &led0;
+        ped-red    = &led1;
     };
 };
