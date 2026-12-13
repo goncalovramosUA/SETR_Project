@@ -7,3 +7,4 @@ project(hello_world)
 
 target_sources(app PRIVATE src/main.c)
 target_sources(app PRIVATE src/devices.c)
+target_sources(app PRIVATE src/tlights_controller.c)
