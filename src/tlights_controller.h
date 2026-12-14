@@ -13,6 +13,22 @@
 #define T_PED_GREEN_MIN_MS 750  // Time (ms) minimum to green be ON in Pedestrian Light
 #define T_TICK_MS          250  // Minimum Common Divider of all Times - ainda pode ser optimizado consoante os time defs
 
+#define MAX_LOGS 4
+
+enum log_type{
+    STATE,
+    EVENT,
+    WARNING
+};
+
+struct log_msg{
+    enum log_type type;
+    int64_t timestamp_ms;
+    const char* name;
+    const char* value;
+    struct log_msg *next;
+};
+
 enum events{
     EVT_PED_BUTTON, 
     EVT_TIMER_TICK, 

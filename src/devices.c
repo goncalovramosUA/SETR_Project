@@ -16,11 +16,11 @@ static const struct gpio_dt_spec button     = GPIO_DT_SPEC_GET(SW0_NODE, gpios);
 
 static struct gpio_callback button_cb_data;
 
+
 static void button_is_pressed_fnct(const struct device *dev, struct gpio_callback *cb, uint32_t pins)
 {
     LOG_INF("Button Was Pressed!");
 }
-
 
 // Function adapted from Nordic NRF Connect SDK Fundamentals Course - Lesson 4
 static int setup_button(void){
@@ -165,4 +165,3 @@ int toggle_car_y(void){
     }
     return 0;
 }
-
